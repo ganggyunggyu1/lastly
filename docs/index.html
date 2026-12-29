@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>라스트리</title>
+<meta name="description" content="동네 가게에 오늘 남은 음식을 지도에서 찾아 결제하고 픽업하는 서비스">
+<meta property="og:title" content="라스트리">
+<meta property="og:description" content="동네 가게에 오늘 남은 음식을 지도에서 찾아 결제하고 픽업하는 서비스">
+<meta property="og:image" content="https://ganggyunggyu1.github.io/lastly/poster.jpg">
+<style>
+@font-face{font-family:Pretendard;src:local("Pretendard Variable"),local("Pretendard");font-weight:100 900}
+*{box-sizing:border-box;margin:0}
+body{min-height:100svh;background:#141414;color:#f2f2f2;font:400 17px/1.6 Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;display:grid;align-content:center;padding:clamp(20px,4vw,56px)}
+main{width:100%;max-width:min(1280px,calc((100svh - 220px)*16/9));min-width:min(100%,320px);margin:auto}
+video{display:block;width:100%;aspect-ratio:16/9;background:#1f1f1f;border:1px solid #333;border-radius:6px}
+header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:20px}
+h1{font-size:clamp(26px,3vw,36px);line-height:1.25;font-weight:700;letter-spacing:-.02em}
+p{color:#b5b5b5;margin-top:4px}
+nav{display:flex;gap:20px}
+a{color:#f2f2f2;text-decoration:underline;text-decoration-color:#6b6b6b;text-underline-offset:5px;padding:8px 0}
+a:hover{text-decoration-color:#fff}
+a:focus-visible,video:focus-visible{outline:2px solid #fff;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><h1>라스트리</h1><p>손님이 결제하면 사장님 화면에 새 예약이 바로 떠요.</p></div>
+<nav><a href="https://github.com/ganggyunggyu1/lastly">GitHub에서 자세히 보기</a></nav>
+</header>
+<video src="lastly.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+</main>
+</body>
+</html>
